@@ -12,6 +12,8 @@ return {
         vim.keymap.set(mode, l, r, opts)
       end
 
+      map('n', '<leader>gg', '<cmd>Gitsigns diffthis<CR>', { desc = 'Git diff' })
+
       map('n', ']c', function()
         if vim.wo.diff then
           vim.cmd.normal({ ']c', bang = true })
