@@ -1,5 +1,4 @@
 -- Disable default
-vim.keymap.set("n", "Q", "<nop>")
 vim.keymap.set("n", "q", "<nop>")
 
 -- Esc from insert mode by jk buttons
